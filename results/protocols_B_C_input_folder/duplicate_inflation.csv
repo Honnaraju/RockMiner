@@ -1,0 +1,7 @@
+Model,Acc random split (%),Acc duplicate-free (%),Inflation acc (points),F1 random split (%),F1 duplicate-free (%)
+efficientnet_b0,77.24,76.35,0.89,72.7,71.5
+mobilenet_v3_large,76.71,71.28,5.43,71.26,65.13
+mobilenet_v3_small,74.15,70.72,3.42,67.09,64.49
+resnet18,71.79,68.36,3.44,66.67,61.88
+shufflenet_v2_x1_0,75.0,69.82,5.18,69.51,63.3
+squeezenet1_1,68.06,66.55,1.5,62.76,59.71

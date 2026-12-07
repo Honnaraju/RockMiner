@@ -1,0 +1,33 @@
+{
+  "LOCAL_ZIP": "archive.zip",
+  "OUT_DIR": "rock_outputs_input2",
+  "SPLIT_MODES": [
+    "dedup",
+    "random"
+  ],
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 32,
+  "EPOCHS": 30,
+  "PATIENCE": 8,
+  "LR": 0.0003,
+  "WEIGHT_DECAY": 0.0001,
+  "SEEDS": [
+    42,
+    123,
+    2026
+  ],
+  "MODELS": [
+    "mobilenet_v3_small",
+    "mobilenet_v3_large",
+    "efficientnet_b0",
+    "shufflenet_v2_x1_0",
+    "squeezenet1_1",
+    "resnet18"
+  ],
+  "PRETRAINED": true,
+  "DEDUP_HASH_DIST": 4,
+  "DEDUP_ROTATIONS": true,
+  "MIN_IMAGES": 10,
+  "CAM_PER_CLASS": 6,
+  "NUM_WORKERS": 0
+}

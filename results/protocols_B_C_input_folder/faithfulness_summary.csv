@@ -1,0 +1,8 @@
+measure,value,sd
+"AUC MoRF (Grad-CAM, most relevant first)",0.3726632017963788,0.20501718242652964
+AUC random patches,0.4570374287805329,0.25120804458183066
+AUC LeRF (least relevant first),0.6049485990711089,0.19884582838911277
+Share of images MoRF < random (%),64.28571428571429,
+Share of images MoRF < LeRF (%),97.61904761904762,
+Wilcoxon p (MoRF vs random),0.0024274337697534065,
+Wilcoxon p (MoRF vs LeRF),9.094947017729282e-13,
